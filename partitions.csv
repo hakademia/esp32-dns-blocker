@@ -1,0 +1,6 @@
+# Name,     Type, SubType, Offset,   Size
+# One program copy only: Wi-Fi updates would need the space of a second one.
+# 0xe000 stays free because PlatformIO writes its boot_app0 image there.
+nvs,        data, nvs,     0x9000,   0x5000
+app,        app,  factory, 0x10000,  0x160000
+blocklist,  0x40, 0x00,    0x170000, 0x290000

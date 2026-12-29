@@ -1,0 +1,3 @@
+# Domains that must never be blocked, one per line.
+# A line also allows every subdomain. The most specific rule wins.
+# Rebuild and upload the list after a change.

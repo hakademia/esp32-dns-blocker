@@ -1,0 +1,9 @@
+# Wi-Fi name and password
+include/secrets.h
+
+# Generated
+blocklist.bin
+.pio/
+.venv/
+__pycache__/
+.vscode/
