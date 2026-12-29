@@ -45,7 +45,7 @@ MAX_HASHES = (PARTITION_SIZE - HEADER.size) // HASH_BYTES
 
 HAGEZI = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/"
 DEFAULT_SOURCES = [
-    HAGEZI + "pro-onlydomains.txt",  # ads and trackers
+    HAGEZI + "pro.plus-onlydomains.txt",  # ads and trackers
     HAGEZI + "tif.medium-onlydomains.txt",  # malware and phishing
 ]
 

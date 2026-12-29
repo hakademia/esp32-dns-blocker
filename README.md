@@ -4,7 +4,7 @@
 
 A community project developed within **Hakademia**.
 
-**Status:** the lookup code is tested on a computer and the program compiles. It has not been tried on a real board yet.
+**Status:** it runs on an ESP32 DevKit V1 and blocks ads for one computer. It has not been tested with a whole household yet.
 
 ## How it works
 
@@ -66,7 +66,7 @@ Open the address of the board in a browser to see how many queries were blocked.
 
 ### Change the list
 
-The default list combines two lists by [HaGeZi](https://github.com/hagezi/dns-blocklists): Multi Pro (ads and trackers) and a medium threat list (malware and phishing). They are downloaded when you build and are not part of this repository.
+The default list combines two lists by [HaGeZi](https://github.com/hagezi/dns-blocklists): Multi Pro++ (ads and trackers) and a medium threat list (malware and phishing). They are downloaded when you build and are not part of this repository.
 
 ```bash
 # Use other lists: files or https URLs, repeated as needed
